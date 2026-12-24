@@ -1,0 +1,27 @@
+# Important Terminology
+
+- **ASR**: Automatic Speech Recognition.
+- **WER**: Word Error Rate.
+- **CTC**: Connectionist Temporal Classification.
+- **MFCC**: Mel Frequency Cepstral Coefficients.
+- **F0**: Fundamental frequency.
+- **Formant**: resonant frequency band.
+- **Phoneme**: abstract sound unit.
+- **Phone**: concrete sound.
+- **IPA**: International Phonetic Alphabet.
+- **Dysarthria**: neurogenic motor speech disorder.
+- **AOS**: Apraxia of Speech.
+- **SSD**: Speech Sound Disorder.
+- **Disfluency**: interruption in speech flow.
+- **Stuttering**: fluency disorder with repetitions/prolongations/blocks.
+- **Cluttering**: rapid/irregular speech with excessive disfluencies.
+- **VAD**: Voice Activity Detection.
+- **HuBERT**: self-supervised speech model.
+- **RVQ**: Residual Vector Quantization.
+- **SAWF**: Self-Attention Weights of temporal acoustic vector sequence.
+- **SALR**: Speaker-Agnostic Latent Regularisation.
+- **LARD**: Large-scale ARtificial Disfluency Generation.
+- **ATAS**: Automatic Temporal Analysis of Speech.
+- **DArtP**: Dual-ASR Articulatory Precision.
+- **DI-WER**: Disfluency-Inclusive Word Error Rate.
+- **ALM**: Audio-Language Model.
