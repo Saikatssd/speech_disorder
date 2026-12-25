@@ -4,6 +4,22 @@
 
 The M.Tech project evaluates whether pretrained speech representations improve clip-level stuttering detection over MFCC-based models on held-out podcast episodes. The core events are prolongation, block, sound repetition, and word repetition. Interjection is tracked separately.
 
+### Project motto
+
+Fair, leakage-free disfluency detection: given a podcast speech clip, determine whether core stuttering is present and which event types occur — using episode-grouped splits, vote-thresholded labels, and controlled comparisons between MFCC baselines (SVM/LSTM) and pretrained speech representations (e.g., frozen wav2vec 2.0).
+
+### Scope and boundaries
+
+**In scope:**
+- Take a ~3-second SEP-28k podcast clip, run a model (MFCC baseline or Transformer/wav2vec 2.0), and predict whether stuttering is present (binary).
+- Classify which core event types occurred (prolongation, block, sound repetition, word repetition) as a multilabel task; interjection is tracked separately. Optional single-label multiclass is a secondary subset.
+- Use episode-grouped splits (`Show + EpId`) to prevent leakage, and vote-thresholded labels to build transparent targets.
+
+**Out of scope (from SEP-28k alone):**
+- This project cannot reliably diagnose or map broader speech disorders (e.g., dysarthria, apraxia, articulation/phonological disorders). SEP-28k annotators were trained labelers, not clinicians; labels cover disfluency events, not clinical diagnosis or differential mapping.
+- Cross-disorder generalization / domain transfer (e.g., testing whether fluency representations transfer to TORGO/UA-Speech dysarthria or clinical severity scales) is future work, not part of the SEP-28k weight experiments.
+- Note the limits of annotator agreement in SEP-28k, especially on blocks and prolongations, when interpreting results.
+
 ### Classification tasks
 
 | Task | Prediction | Labeling and evaluation |
